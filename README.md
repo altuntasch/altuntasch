@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Ahmet Can Altuntaş, Lead Product Manager who still ships code" width="100%">
 
-**Lead Product Manager at Getir**, computer engineer and former startup co-founder, based in Ankara, Türkiye. I started as a front-end developer, moved into product in 2018, and now build my own games with AI coding agents.
+**Lead Product Manager at Getir**, computer engineer and former startup co-founder, based in Ankara, Türkiye. I started as a front-end developer, moved into product in 2018, and now build my own games and web apps with AI coding agents.
 
 [Website](https://www.aahmet.com) · [Full CV](https://www.aahmet.com/cv) · [LinkedIn](https://www.linkedin.com/in/ahmetaltuntas/)
 
@@ -18,6 +18,12 @@
 <a href="https://altuntasch.github.io/dino-defence/"><img src="assets/dino-defence.jpg" alt="Dino Defence title screen: a T-Rex guards a nest of eggs beside a forest path" width="100%"></a>
 
 **[Dino Defence](https://github.com/altuntasch/dino-defence)** is a mobile-first tower defence game where dinosaurs protect their eggs from farm animals. It runs on Phaser with a custom 2D skeletal animation runtime, in Turkish and English. **[Play it in your browser](https://altuntasch.github.io/dino-defence/)**
+
+<a href="https://keltoquest.vercel.app"><img src="assets/keltoquest.jpg" alt="KeltoQuest suggesting which game to play next, with quality scores and a reason for each pick" width="49%"></a> <a href="https://www.aahmet.com/cv"><img src="assets/aahmet.jpg" alt="The Living CV page on aahmet.com" width="49%"></a>
+
+**[KeltoQuest](https://keltoquest.vercel.app)** is a game backlog manager that learns from your ratings, suggests what to play next and explains why. It is built with Next.js, TypeScript and Supabase. The screenshot uses fictional demo data, and the source is private.
+
+**[aahmet.com](https://www.aahmet.com)** is my personal site, with a living CV and a blog. It is built with Next.js, TypeScript and Tailwind CSS. The source is private.
 
 **[Neon Slots: Run](https://github.com/altuntasch/slotmachinegame)** is a small roguelike slot machine prototype in plain HTML, CSS and JavaScript.
 
