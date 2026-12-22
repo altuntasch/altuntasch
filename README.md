@@ -1,10 +1,12 @@
-<img src="assets/banner.svg" alt="Ahmet Altuntaş, Lead Product Manager who still ships code" width="100%">
+<img src="assets/banner.svg" alt="Ahmet Altuntaş, Lead Product Manager at Getir" width="100%">
 
-**Lead Product Manager at Getir**, computer engineer and former startup co-founder, based in Ankara, Türkiye. I started as a front-end developer, moved into product in 2018, and now build my own games and web apps with AI coding agents.
+I'm a **Lead Product Manager at Getir**, based in Ankara, Türkiye. I studied computer engineering and worked as a front-end developer before moving into product in 2018. In my spare time I like experimenting with small games and web projects, mostly with the help of AI tools.
 
 [Website](https://www.aahmet.com) · [Full CV](https://www.aahmet.com/cv) · [LinkedIn](https://www.linkedin.com/in/ahmetaltuntas/)
 
-## Projects
+## Hobby projects
+
+Things I try out in my spare time.
 
 <table>
 <tr>
