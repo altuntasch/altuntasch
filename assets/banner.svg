@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Ahmet Can Altuntaş, Lead Product Manager who builds">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17122b"/><stop offset="1" stop-color="#251a4a"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <g fill="#8f6ee8">
+    <rect x="900" y="196" width="36" height="44" rx="5" opacity=".35"/>
+    <rect x="952" y="168" width="36" height="72" rx="5" opacity=".5"/>
+    <rect x="1004" y="134" width="36" height="106" rx="5" opacity=".7"/>
+    <rect x="1056" y="92" width="36" height="148" rx="5" opacity=".85"/>
+    <rect x="1108" y="50" width="36" height="190" rx="5"/>
+  </g>
+  <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="60" y="138" font-size="62" font-weight="700" fill="#ffffff">Ahmet Can Altuntaş</text>
+    <text x="62" y="190" font-size="28" fill="#cfc3f5">Lead Product Manager who still ships code</text>
+    <text x="62" y="236" font-size="20" fill="#a99bd6">AdTech  ·  Commerce  ·  B2B data products</text>
+  </g>
+</svg>
