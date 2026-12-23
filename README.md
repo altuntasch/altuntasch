@@ -11,21 +11,21 @@ Things I try out in my spare time.
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://keltoquest.vercel.app"><img src="assets/keltoquest.jpg" alt="KeltoQuest, a game backlog app, suggesting which game to play next, with quality scores and a reason for each pick" width="100%"></a>
+<h3><a href="https://keltoquest.vercel.app">KeltoQuest</a></h3>
+<p>A game backlog manager that learns from your ratings, suggests what to play next and explains why. Built with Next.js, TypeScript and Supabase. Screenshot shows demo data.<br><a href="https://keltoquest.vercel.app">Open the app</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://altuntasch.github.io/dino-defence/"><img src="assets/dino-defence.jpg" alt="Dino Defence title screen: a T-Rex guards a nest of eggs beside a forest path" width="100%"></a>
 <h3><a href="https://altuntasch.github.io/dino-defence/">Dino Defence</a></h3>
 <p>A mobile-first tower defence game where dinosaurs protect their eggs from farm animals. Built with Phaser and a custom 2D skeletal animation runtime.<br><a href="https://altuntasch.github.io/dino-defence/">Play</a> · <a href="https://github.com/altuntasch/dino-defence">Code</a></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://keltoquest.vercel.app"><img src="assets/keltoquest.jpg" alt="KeltoQuest suggesting which game to play next, with quality scores and a reason for each pick" width="100%"></a>
-<h3><a href="https://keltoquest.vercel.app">KeltoQuest</a></h3>
-<p>A game backlog manager that learns from your ratings, suggests what to play next and explains why. Built with Next.js, TypeScript and Supabase. Screenshot shows demo data.<br><a href="https://keltoquest.vercel.app">Open the app</a></p>
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.aahmet.com"><img src="assets/aahmet.jpg" alt="The Living CV page on aahmet.com" width="100%"></a>
-<h3><a href="https://www.aahmet.com">aahmet.com</a></h3>
-<p>My personal site, with a living CV and a blog. Built with Next.js, TypeScript and Tailwind CSS.<br><a href="https://www.aahmet.com">Visit</a></p>
+<a href="https://arcade-platform-phi.vercel.app"><img src="assets/arcade-platform.jpg" alt="Arcade Platform with six games: Dino Defence, Kurye Rush, Televole Wars, Depo Blok, Neon Slots and Nebula Escape" width="100%"></a>
+<h3><a href="https://arcade-platform-phi.vercel.app">Arcade Platform</a></h3>
+<p>An experiment in putting small browser games on one portal with a shared profile, XP and daily tasks. Built with React, Vite and Canvas.<br><a href="https://arcade-platform-phi.vercel.app">Play</a> · <a href="https://github.com/altuntasch/arcade-platform">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://arcade-platform-phi.vercel.app/games/neon-slots/"><img src="assets/neon-slots.jpg" alt="Neon Slots, a five-reel slot machine with a round goal and an upgrade shop" width="100%"></a>
@@ -35,9 +35,9 @@ Things I try out in my spare time.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://arcade-platform-phi.vercel.app"><img src="assets/arcade-platform.jpg" alt="Arcade Platform with six games: Dino Defence, Kurye Rush, Televole Wars, Depo Blok, Neon Slots and Nebula Escape" width="100%"></a>
-<h3><a href="https://arcade-platform-phi.vercel.app">Arcade Platform</a></h3>
-<p>An experiment in putting small browser games on one portal with a shared profile, XP and daily tasks. Built with React, Vite and Canvas.<br><a href="https://arcade-platform-phi.vercel.app">Play</a> · <a href="https://github.com/altuntasch/arcade-platform">Code</a></p>
+<a href="https://www.aahmet.com"><img src="assets/aahmet.jpg" alt="The Living CV page on aahmet.com" width="100%"></a>
+<h3><a href="https://www.aahmet.com">aahmet.com</a></h3>
+<p>My personal site, with a living CV and a blog. Built with Next.js, TypeScript and Tailwind CSS.<br><a href="https://www.aahmet.com">Visit</a></p>
 </td>
 </tr>
 </table>
