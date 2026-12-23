@@ -35,9 +35,9 @@ Things I try out in my spare time.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/altuntasch/arcade-platform"><img src="assets/arcade-platform.jpg" alt="Arcade Platform game library with Nebula Escape, Kurye Rush and Depo Blok" width="100%"></a>
-<h3><a href="https://github.com/altuntasch/arcade-platform">Arcade Platform</a></h3>
-<p>An experiment in putting small browser games on one portal with a shared profile, XP and daily tasks. Built with React, Vite and Canvas.<br><a href="https://github.com/altuntasch/arcade-platform">Code</a></p>
+<a href="https://arcade-platform-phi.vercel.app"><img src="assets/arcade-platform.jpg" alt="Arcade Platform game library with Nebula Escape, Kurye Rush and Depo Blok" width="100%"></a>
+<h3><a href="https://arcade-platform-phi.vercel.app">Arcade Platform</a></h3>
+<p>An experiment in putting small browser games on one portal with a shared profile, XP and daily tasks. Built with React, Vite and Canvas.<br><a href="https://arcade-platform-phi.vercel.app">Play</a> · <a href="https://github.com/altuntasch/arcade-platform">Code</a></p>
 </td>
 </tr>
 </table>
