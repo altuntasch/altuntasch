@@ -28,9 +28,9 @@ Things I try out in my spare time.
 <p>My personal site, with a living CV and a blog. Built with Next.js, TypeScript and Tailwind CSS.<br><a href="https://www.aahmet.com">Visit</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/altuntasch/slotmachinegame"><img src="assets/neon-slots.jpg" alt="Neon Slots: Run, a five-reel slot machine with a target score" width="100%"></a>
-<h3><a href="https://github.com/altuntasch/slotmachinegame">Neon Slots: Run</a></h3>
-<p>A small roguelike slot machine prototype: beat the target score, then upgrade your build in the shop. Plain HTML, CSS and JavaScript.<br><a href="https://github.com/altuntasch/slotmachinegame">Code</a></p>
+<a href="https://arcade-platform-phi.vercel.app/games/neon-slots/"><img src="assets/neon-slots.jpg" alt="Neon Slots, a five-reel slot machine with a round goal and an upgrade shop" width="100%"></a>
+<h3><a href="https://arcade-platform-phi.vercel.app/games/neon-slots/">Neon Slots</a></h3>
+<p>A small roguelike slot machine: beat the round goal, then upgrade your build in the shop. In-game credits only, no real money. Plain HTML, CSS and JavaScript.<br><a href="https://arcade-platform-phi.vercel.app/games/neon-slots/">Play</a> · <a href="https://github.com/altuntasch/arcade-platform/tree/main/src/games/neon-slots">Code</a></p>
 </td>
 </tr>
 <tr>
